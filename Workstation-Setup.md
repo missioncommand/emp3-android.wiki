@@ -15,10 +15,12 @@ The following was performed on Fedora 25 with fish as the default shell.
 
 2. Add the following to “~/.config/fish/config.fish”
 
+    ```
     set -x ANDROID_HOME ~/Android/Sdk
     set -x ANDROID_EMULATOR_USE_SYSTEM_LIBS 1
     set -gx fish_user_paths $fish_user_paths $ANDROID_HOME/platform-tools
     set -gx fish_user_paths $fish_user_paths $ANDROID_HOME/build-tools/latest
+    ```
 
 3. Restart Android Studio
 
@@ -32,9 +34,11 @@ The following was performed on Fedora 25 with fish as the default shell.
 
 3. Edit the PATH variable and add the following entries.
 
+    ```
     %ANDROID_HOME%\tools
     %ANDROID_HOME%\platform-tools
     %ANDROID_HOME%\extras
+    ```
 
 4. Restart Android Studio
 
