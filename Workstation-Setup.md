@@ -42,3 +42,19 @@ The following was performed on Fedora 25 with fish as the default shell.
 
 4. Restart Android Studio
 
+## Importing Project ##
+
+1. Select **Import Project**
+
+2. Point to your locally cloned emp3-android repo's build.gradle
+
+3. After importing go to **File** then select **Settings**.
+
+4. Under the **Appearance & Behavior** tab go to the ** System Settings** tab and select **Android SDK**. Ensure that **Android 6.0(Marshmallow) is selected. If it is not, select and download it.
+
+5. Click **Ok** and exit the settings window.
+
+6. Find the **Terminal** window (typically at the bottom right).
+
+7. In the terminal window type **gradlew build** or **./gradlew build** on Linux. Wait for the build to finish.
+
