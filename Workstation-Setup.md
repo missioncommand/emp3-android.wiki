@@ -1,5 +1,5 @@
 
-##Setting up EMP Environment##
+# Setting up EMP Environment #
 
 1. Download JDK 1.8 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 
 or `sudo yum install java-1.8.0-openjdk-devel` if on Fedora.
@@ -14,7 +14,7 @@ The following was performed on Fedora 25 with fish as the default shell.
 1. Edit `~/.config/fish/config.fish` . Create the file if it doesn’t already exist.
 
 2. Add the following to “~/.config/fish/config.fish”
-    # Android
+
     set -x ANDROID_HOME ~/Android/Sdk
     set -x ANDROID_EMULATOR_USE_SYSTEM_LIBS 1
     set -gx fish_user_paths $fish_user_paths $ANDROID_HOME/platform-tools
