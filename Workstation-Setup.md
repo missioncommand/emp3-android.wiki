@@ -50,7 +50,7 @@ The following was performed on Fedora 25 with fish as the default shell.
 
 3. After importing go to **File** then select **Settings**.
 
-4. Under the **Appearance & Behavior** tab go to the ** System Settings** tab and select **Android SDK**. Ensure that **Android 6.0(Marshmallow) is selected. If it is not, select and download it.
+4. Under the **Appearance & Behavior** tab go to the **System Settings** tab and select **Android SDK**. Ensure that **Android 6.0(Marshmallow)** is selected. If it is not, select and download it.
 
 5. Click **Ok** and exit the settings window.
 
