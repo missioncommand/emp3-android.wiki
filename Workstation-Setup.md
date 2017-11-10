@@ -30,7 +30,7 @@ The following was performed on Fedora 25 with fish as the default shell.
 
 2. Create the following entries under System Variables.
 
-    ANDROID_HOME C:\Users\<user name>\AppData\Local\Android\Sdk
+    ANDROID_HOME C:\Users\\\<user name>\AppData\Local\Android\Sdk
 
 3. Edit the PATH variable and add the following entries.
 
